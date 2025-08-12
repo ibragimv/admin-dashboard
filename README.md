@@ -1,1 +1,2 @@
-This is a [Next.js](https://nextjs.org/) project 
+This is profissional admin dashboard
+Builded with [Next.js](https://nextjs.org/) project 
